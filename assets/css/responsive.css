@@ -1,0 +1,286 @@
+/* Tablettes */
+@media (max-width: 1024px) {
+    .container {
+        width: 95%;
+    }
+    
+    .hero h1 {
+        font-size: 2.5rem;
+    }
+    
+    .about-content,
+    .zones-content,
+    .contact-grid,
+    .devis-content {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+    
+    .mv-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* Mobiles */
+@media (max-width: 768px) {
+    h1 {
+        font-size: 2rem;
+    }
+    
+    h2 {
+        font-size: 1.75rem;
+    }
+    
+    .nav ul {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        background: var(--background);
+        flex-direction: column;
+        padding: 1rem 0;
+        box-shadow: var(--shadow);
+    }
+    
+    .nav ul.show {
+        display: flex;
+    }
+    
+    .mobile-toggle {
+        display: flex;
+    }
+    
+    .mobile-toggle.active span:nth-child(1) {
+        transform: rotate(-45deg) translate(-5px, 6px);
+    }
+    
+    .mobile-toggle.active span:nth-child(2) {
+        opacity: 0;
+    }
+    
+    .mobile-toggle.active span:nth-child(3) {
+        transform: rotate(45deg) translate(-5px, -6px);
+    }
+    
+    .hero {
+        height: 70vh;
+        min-height: 500px;
+    }
+    
+    .hero-content h1 {
+        font-size: 2.5rem;
+    }
+    
+    .hero-content p {
+        font-size: 1.1rem;
+    }
+    
+    .slider-controls {
+        bottom: 20px;
+        gap: 1rem;
+    }
+    
+    .slider-prev,
+    .slider-next {
+        width: 40px;
+        height: 40px;
+        font-size: 1.25rem;
+    }
+
+    
+    .hero-buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .hero-buttons a {
+        width: 100%;
+        max-width: 300px;
+        text-align: center;
+    }
+
+    .temoignage-card {
+        padding: 2rem 1.5rem;
+    }
+    
+    .temoignage-author {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .author-avatar {
+        width: 50px;
+        height: 50px;
+    }
+    
+    .confidence-stats {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 1.5rem;
+    }
+    
+    .confidence-stat {
+        padding: 1.5rem 0.5rem;
+    }
+    
+    .confidence-stat .stat-number {
+        font-size: 2rem;
+    }
+    
+    .temoignages-controls {
+        gap: 1.5rem;
+    }
+    
+    .temoignage-prev,
+    .temoignage-next {
+        width: 45px;
+        height: 45px;
+    }
+
+    
+    .presentation-grid,
+    .services-grid,
+    .valeurs-grid,
+    .process-steps {
+        grid-template-columns: 1fr;
+    }
+    
+    .stats {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+    
+    .service-content {
+        grid-template-columns: 1fr;
+    }
+    
+    .cta-buttons,
+    .map-actions {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .footer-bottom {
+        flex-direction: column;
+        text-align: center;
+    }
+    
+    .footer-links {
+        justify-content: center;
+    }
+}
+
+/* Petits mobiles */
+@media (max-width: 480px) {
+    .hero {
+        height: 60vh;
+        min-height: 400px;
+    }
+    
+    .hero-content h1 {
+        font-size: 2rem;
+    }
+    
+    .hero-content p {
+        font-size: 1rem;
+        margin-bottom: 2rem;
+    }
+    
+    .slider-controls {
+        bottom: 15px;
+    }
+    
+    .hero-buttons {
+        flex-direction: column;
+        align-items: center;
+    }
+    
+    .hero-buttons a {
+        width: 100%;
+        max-width: 250px;
+        text-align: center;
+    }
+    
+    .page-header {
+        padding: 100px 0 40px;
+    }
+    
+    .page-header h1 {
+        font-size: 2rem;
+    }
+
+     .temoignages {
+        padding: 3rem 0;
+    }
+    
+    .temoignage-card {
+        padding: 1.5rem 1rem;
+    }
+    
+    .quote-icon {
+        font-size: 3rem;
+    }
+    
+    .temoignage-text {
+        font-size: 1rem;
+        line-height: 1.6;
+    }
+    
+    .confidence-stats {
+        grid-template-columns: 1fr;
+        gap: 1rem;
+    }
+    
+    .temoignages-controls {
+        gap: 1rem;
+        margin-bottom: 2rem;
+    }
+    
+    .temoignage-dots {
+        gap: 0.5rem;
+    }
+    
+    .temoignage-dot {
+        width: 10px;
+        height: 10px;
+    }
+    
+    .service-category,
+    .mv-card,
+    .map-placeholder {
+        padding: 1.5rem;
+    }
+    
+    .btn-primary,
+    .btn-secondary {
+        padding: 0.875rem 1.5rem;
+        font-size: 0.9rem;
+    }
+    
+    .footer-content {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+    
+    .footer-logo {
+        justify-content: center;
+    }
+}
+
+/* Support tactile amélioré */
+@media (hover: none) and (pointer: coarse) {
+    .slider-prev,
+    .slider-next {
+        width: 44px;
+        height: 44px;
+    }
+    
+    .dot {
+        width: 14px;
+        height: 14px;
+    }
+}

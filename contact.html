@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contactez Transit Bénin - Coordonnées, formulaire de contact et localisation à Cotonou">
+    <title>Contact - Transit Bénin</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header (identique) -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <img src="assets/img/logo.png" alt="Transit Bénin - Logo">
+                <span>Transit Bénin</span>
+            </div>
+            <nav class="nav">
+                <ul>
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="about.html">À propos</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                    <li><a href="devis.html" class="btn-devis">Devis</a></li>
+                </ul>
+            </nav>
+            <div class="mobile-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Contactez-nous</h1>
+            <p>Notre équipe est à votre écoute pour répondre à toutes vos questions</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info">
+                    <h2>Nos coordonnées</h2>
+                    <div class="contact-item">
+                        <h3>📍 Adresse</h3>
+                        <p>Siège social: Cotonou, Bénin<br>
+                        Bureau portuaire: Port autonome de Cotonou<br>
+                        Bureau aéroport: Aéroport international de Cotonou</p>
+                    </div>
+                    <div class="contact-item">
+                        <h3>📞 Téléphone</h3>
+                        <p>+229 XX XX XX XX (Standard)<br>
+                        +229 XX XX XX XX (WhatsApp/Urgences)</p>
+                    </div>
+                    <div class="contact-item">
+                        <h3>✉️ Email</h3>
+                        <p>contact@transitbenin.bj<br>
+                        operations@transitbenin.bj</p>
+                    </div>
+                    <div class="contact-item">
+                        <h3>🕒 Horaires d'ouverture</h3>
+                        <p>Lundi - Vendredi: 8h00 - 18h00<br>
+                        Samedi: 9h00 - 13h00<br>
+                        Urgences: 24h/24 sur WhatsApp</p>
+                    </div>
+                    <div class="social-contact">
+                        <h3>Suivez-nous</h3>
+                        <div class="social-links">
+                            <a href="#" class="social-link">LinkedIn</a>
+                            <a href="#" class="social-link">Facebook</a>
+                            <a href="#" class="social-link">WhatsApp</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <h2>Envoyez-nous un message</h2>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Nom complet *</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="company">Société</label>
+                            <input type="text" id="company" name="company">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email *</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Téléphone</label>
+                            <input type="tel" id="phone" name="phone">
+                        </div>
+                        <div class="form-group">
+                            <label for="subject">Sujet *</label>
+                            <select id="subject" name="subject" required>
+                                <option value="">Sélectionnez un sujet</option>
+                                <option value="devis">Demande de devis</option>
+                                <option value="info">Demande d'information</option>
+                                <option value="suivi">Suivi de dossier</option>
+                                <option value="autre">Autre</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message *</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn-primary">Envoyer le message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Carte -->
+    <section class="map-section">
+        <div class="container">
+            <h2>Notre localisation</h2>
+            <div class="map-placeholder">
+                <div class="map-content">
+                    <h3>Siège social - Cotonou, Bénin</h3>
+                    <p>📍 Adresse complète à préciser</p>
+                    <p>🚗 Accès facile et parking disponible</p>
+                    <div class="map-actions">
+                        <a href="#" class="btn-secondary">Voir sur Google Maps</a>
+                        <a href="#" class="btn-secondary">Itinéraire</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <img src="assets/img/logo.png" alt="Transit Bénin">
+                        <span>Transit Bénin</span>
+                    </div>
+                    <p>Votre partenaire de confiance pour le transit et la logistique en Afrique de l'Ouest depuis 2007.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="LinkedIn">in</a>
+                        <a href="#" aria-label="Facebook">f</a>
+                        <a href="#" aria-label="WhatsApp">wa</a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact</h3>
+                    <div class="contact-info">
+                        <p><img src="assets/icons/espace-reserve.png" alt=""> Hilla-condji, Bénin</p>
+                        <p><img src="assets/icons/coup-de-fil.png" alt=""> +229 01 94 19 20 77 </p> 
+                        <p><img src="assets/icons/coup-de-fil.png" alt=""> +228 93 99 65 43 </p>
+                        <p><img src="assets/icons/e-mail.png" alt=""> contact@transitbenin.bj</p>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Liens rapides</h3>
+                    <ul>
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="about.html">À propos</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="devis.html">Devis</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Certifications</h3>
+                    <div class="certifications">
+                        <p><img src="assets/icons/qualite.png" alt=""> RCCM: BJ-Cotonou-XXXXX</p>
+                        <p><img src="assets/icons/qualite.png" alt=""> Agrément Douane N°XXXX</p>
+                        <p><img src="assets/icons/qualite.png" alt=""> Membre UAC-CCI</p>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>
+                    &copy; <span id="year"></span> Transit Bénin. Tous droits réservés. | Réalisé par <strong><a href="https://github.com/Ben10P">Ben10-Pro</a></strong>
+                </p>
+                <div class="footer-links">
+                    <a href="legale-politique.html">Mentions légales</a>
+                    <a href="legale-politique.html">Politique de confidentialité</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>

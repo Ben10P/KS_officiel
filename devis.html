@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Demande de devis gratuit pour vos opérations de transit au Bénin et en Afrique de l'Ouest">
+    <title>Demande de devis - Transit Bénin</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <link rel="stylesheet" href="assets/css/responsive.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header (identique) -->
+    <header class="header">
+        <div class="container">
+            <div class="logo">
+                <img src="assets/img/logo.png" alt="Transit Bénin - Logo">
+                <span>Transit Bénin</span>
+            </div>
+            <nav class="nav">
+                <ul>
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="about.html">À propos</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="devis.html" class="btn-devis active">Devis</a></li>
+                </ul>
+            </nav>
+            <div class="mobile-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Demande de devis</h1>
+            <p>Obtenez une estimation personnalisée pour votre projet de transit</p>
+        </div>
+    </section>
+
+    <!-- Formulaire Devis -->
+    <section class="devis-section">
+        <div class="container">
+            <div class="devis-content">
+                <div class="devis-info">
+                    <h2>Devis gratuit et sans engagement</h2>
+                    <p>Remplissez ce formulaire et notre équipe vous répondra sous 24h avec une estimation détaillée.</p>
+                    
+                    <div class="devis-benefits">
+                        <h3>Pourquoi choisir Transit Bénin ?</h3>
+                        <ul>
+                            <li>✅ Devis transparent sans frais cachés</li>
+                            <li>✅ Expertise de 15 ans en transit régional</li>
+                            <li>✅ Réponse sous 24 heures ouvrées</li>
+                            <li>✅ Accompagnement personnalisé</li>
+                            <li>✅ Solutions optimisées pour réduire vos coûts</li>
+                        </ul>
+                    </div>
+
+                    <div class="urgence-contact">
+                        <h3>📞 Urgence ?</h3>
+                        <p>Pour une demande urgente, contactez-nous directement :</p>
+                        <p><strong>+229 XX XX XX XX (WhatsApp)</strong></p>
+                    </div>
+                </div>
+
+                <div class="devis-form">
+                    <form id="devisForm">
+                        <div class="form-section">
+                            <h3>Informations personnelles</h3>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="devis-nom">Nom *</label>
+                                    <input type="text" id="devis-nom" name="nom" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="devis-prenom">Prénom *</label>
+                                    <input type="text" id="devis-prenom" name="prenom" required>
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="devis-societe">Société</label>
+                                    <input type="text" id="devis-societe" name="societe">
+                                </div>
+                                <div class="form-group">
+                                    <label for="devis-email">Email *</label>
+                                    <input type="email" id="devis-email" name="email" required>
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="devis-telephone">Téléphone *</label>
+                                    <input type="tel" id="devis-telephone" name="telephone" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="devis-pays">Pays *</label>
+                                    <select id="devis-pays" name="pays" required>
+                                        <option value="">Sélectionnez votre pays</option>
+                                        <option value="benin">Bénin</option>
+                                        <option value="niger">Niger</option>
+                                        <option value="burkina">Burkina Faso</option>
+                                        <option value="togo">Togo</option>
+                                        <option value="nigeria">Nigeria</option>
+                                        <option value="autre">Autre</option>
+                                    </select>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="form-section">
+                            <h3>Détails de l'opération</h3>
+                            <div class="form-group">
+                                <label for="devis-type">Type de marchandise *</label>
+                                <select id="devis-type" name="type_marchandise" required>
+                                    <option value="">Sélectionnez le type</option>
+                                    <option value="conteneur">Conteneur</option>
+                                    <option value="vrac">Vrac</option>
+                                    <option value="colis">Colis</option>
+                                    <option value="vehicule">Véhicule</option>
+                                    <option value="materiel">Matériel industriel</option>
+                                    <option value="autre">Autre</option>
+                                </select>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="devis-origine">Pays d'origine *</label>
+                                    <input type="text" id="devis-origine" name="origine" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="devis-destination">Pays de destination *</label>
+                                    <input type="text" id="devis-destination" name="destination" required>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="devis-poids">Poids approximatif (kg)</label>
+                                <input type="number" id="devis-poids" name="poids" min="0">
+                            </div>
+                            <div class="form-group">
+                                <label for="devis-volume">Volume (m³)</label>
+                                <input type="number" id="devis-volume" name="volume" min="0" step="0.1">
+                            </div>
+                        </div>
+
+                        <div class="form-section">
+                            <h3>Services demandés</h3>
+                            <div class="checkbox-group">
+                                <label class="checkbox">
+                                    <input type="checkbox" name="services[]" value="transit">
+                                    <span>Transit & Dédouanement</span>
+                                </label>
+                                <label class="checkbox">
+                                    <input type="checkbox" name="services[]" value="transport">
+                                    <span>Transport</span>
+                                </label>
+                                <label class="checkbox">
+                                    <input type="checkbox" name="services[]" value="stockage">
+                                    <span>Stockage & Entreposage</span>
+                                </label>
+                                <label class="checkbox">
+                                    <input type="checkbox" name="services[]" value="conseil">
+                                    <span>Conseil & Assistance</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <div class="form-section">
+                            <h3>Informations complémentaires</h3>
+                            <div class="form-group">
+                                <label for="devis-message">Détails supplémentaires</label>
+                                <textarea id="devis-message" name="message" rows="4" placeholder="Décrivez votre marchandise, vos contraintes de délai, vos besoins spécifiques..."></textarea>
+                            </div>
+                        </div>
+
+                        <div class="form-submit">
+                            <button type="submit" class="btn-primary btn-large">Demander mon devis gratuit</button>
+                            <p class="form-note">* Champs obligatoires. Vos données sont confidentielles.</p>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Devis -->
+    <section class="process-devis">
+        <div class="container">
+            <h2>Notre processus</h2>
+            <div class="process-steps">
+                <div class="step">
+                    <div class="step-number">1</div>
+                    <h3>Demande de devis</h3>
+                    <p>Remplissez le formulaire avec les détails de votre opération</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">2</div>
+                    <h3>Analyse technique</h3>
+                    <p>Notre équipe étudie votre demande et identifie la meilleure solution</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">3</div>
+                    <h3>Devis personnalisé</h3>
+                    <p>Vous recevez une estimation détaillée sous 24 heures</p>
+                </div>
+                <div class="step">
+                    <div class="step-number">4</div>
+                    <h3>Lancement</h3>
+                    <p>Validation et mise en œuvre de votre projet</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <img src="assets/img/logo.png" alt="Transit Bénin">
+                        <span>Transit Bénin</span>
+                    </div>
+                    <p>Votre partenaire de confiance pour le transit et la logistique en Afrique de l'Ouest depuis 2007.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="LinkedIn">in</a>
+                        <a href="#" aria-label="Facebook">f</a>
+                        <a href="#" aria-label="WhatsApp">wa</a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Contact</h3>
+                    <div class="contact-info">
+                        <p><img src="assets/icons/espace-reserve.png" alt=""> Hilla-condji, Bénin</p>
+                        <p><img src="assets/icons/coup-de-fil.png" alt=""> +229 01 94 19 20 77 </p> 
+                        <p><img src="assets/icons/coup-de-fil.png" alt=""> +228 93 99 65 43 </p>
+                        <p><img src="assets/icons/e-mail.png" alt=""> contact@transitbenin.bj</p>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3>Liens rapides</h3>
+                    <ul>
+                        <li><a href="index.html">Accueil</a></li>
+                        <li><a href="about.html">À propos</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="devis.html">Devis</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3>Certifications</h3>
+                    <div class="certifications">
+                        <p><img src="assets/icons/qualite.png" alt=""> RCCM: BJ-Cotonou-XXXXX</p>
+                        <p><img src="assets/icons/qualite.png" alt=""> Agrément Douane N°XXXX</p>
+                        <p><img src="assets/icons/qualite.png" alt=""> Membre UAC-CCI</p>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>
+                    &copy; <span id="year"></span> Transit Bénin. Tous droits réservés. | Réalisé par <strong><a href="https://github.com/Ben10P">Ben10-Pro</a></strong>
+                </p>
+                <div class="footer-links">
+                    <a href="legale-politique.html">Mentions légales</a>
+                    <a href="legale-politique.html">Politique de confidentialité</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="assets/js/main.js"></script>
+</body>
+</html>
